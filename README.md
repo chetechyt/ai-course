@@ -27,18 +27,18 @@ Read at your own pace, revise before an interview, or share with a friend who is
 
 | # | Episode | Status | Watch |
 |:--:|:--|:--:|:--:|
-| **01** | What is AI? (myths vs reality) | ✅ Published | ▶️ on the channel |
-| **02** | A short history of AI | ✅ Published | [▶️ YouTube](https://youtu.be/rdr5NkdYAfw) |
-| **03** | AI vs ML vs Deep Learning vs GenAI | ✅ Published | [▶️ YouTube](https://youtu.be/F2U0DEhzJ0s) |
-| **04** | How machines “learn” from data | ✅ Published | [▶️ YouTube](https://youtu.be/MPj_eMNuDDw) |
-| **05** | The ways machines learn: supervised, unsupervised, self-supervised & reinforcement | ✅ Published | [▶️ YouTube](https://youtu.be/-yCqeZ-3m1w) |
-| **06** | Data: features, labels & train/validation/test splits | ✅ Published | [▶️ YouTube](https://youtu.be/VyuCKF_mrH8) |
+| **01** | What is AI? (myths vs reality) | ✅ Published | ▶️ on the channel · [📝 Notes](episodes/ep01-what-is-ai/) |
+| **02** | A short history of AI | ✅ Published | [▶️ YouTube](https://youtu.be/rdr5NkdYAfw) · [📝 Notes](episodes/ep02-history-of-ai/) |
+| **03** | AI vs ML vs Deep Learning vs GenAI | ✅ Published | [▶️ YouTube](https://youtu.be/F2U0DEhzJ0s) · [📝 Notes](episodes/ep03-ai-vs-ml-vs-deep-learning-vs-genai/) |
+| **04** | How machines “learn” from data | ✅ Published | [▶️ YouTube](https://youtu.be/MPj_eMNuDDw) · [📝 Notes](episodes/ep04-how-machines-learn/) |
+| **05** | The ways machines learn: supervised, unsupervised, self-supervised & reinforcement | ✅ Published | [▶️ YouTube](https://youtu.be/-yCqeZ-3m1w) · [📝 Notes](episodes/ep05-ways-machines-learn/) |
+| **06** | Data: features, labels & train/validation/test splits | ✅ Published | [▶️ YouTube](https://youtu.be/VyuCKF_mrH8) · [📝 Notes](episodes/ep06-features-labels-data-splits/) |
 
 ### 📈 Phase 2 · Core Machine Learning
 
 | # | Episode | Status | Watch |
 |:--:|:--|:--:|:--:|
-| **07** | Regression | ✅ Published | [▶️ YouTube](https://youtu.be/X3cJ1kGKUeI) |
+| **07** | Regression | ✅ Published | [▶️ YouTube](https://youtu.be/X3cJ1kGKUeI) · [📝 Notes](episodes/ep07-linear-regression/) |
 | **08** | Classification | ✅ Published | [▶️ YouTube](https://youtu.be/Jo17-NhFvj4) |
 | **09** | Clustering | ✅ Published | [▶️ YouTube](https://youtu.be/9DJwfct2tcY) |
 | **10** | Decision trees, random forests & boosting | ✅ Published | [▶️ YouTube](https://youtu.be/KYG7DYjVW0c) |
