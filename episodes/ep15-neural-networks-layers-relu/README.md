@@ -15,16 +15,16 @@
 ```mermaid
 flowchart LR
     subgraph IN["📥 Input layer"]
-      i1(( )):::n
-      i2(( )):::n
+      i1(("clue 1")):::n
+      i2(("clue 2")):::n
     end
     subgraph H["🧠 Hidden layer(s)"]
-      h1(( )):::h
-      h2(( )):::h
-      h3(( )):::h
+      h1(("h1")):::h
+      h2(("h2")):::h
+      h3(("h3")):::h
     end
     subgraph OUT["📤 Output layer"]
-      o1(( )):::o
+      o1(("answer")):::o
     end
     i1 --> h1 & h2 & h3
     i2 --> h1 & h2 & h3
