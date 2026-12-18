@@ -24,4 +24,8 @@ Notes are being added newest episodes first. See the [course roadmap](../README.
 | **17** | Gradient descent | [📝 open](./ep17-gradient-descent/) |
 | **18** | Backpropagation | [📝 open](./ep18-backpropagation/) |
 | **19** | CNNs: how AI sees | [📝 open](./ep19-cnns-how-ai-sees/) |
+| **20** | Memory before transformers: RNNs & LSTMs | [📝 open](./ep20-rnns-lstms/) |
+| **21** | From text to tokens | [📝 open](./ep21-tokens/) |
+| **22** | Embeddings: meaning as coordinates | [📝 open](./ep22-embeddings/) |
+| **23** | Attention | [📝 open](./ep23-attention/) |
 | **29** | From base model to assistant: post-training | [📝 open](./ep29-post-training/) |

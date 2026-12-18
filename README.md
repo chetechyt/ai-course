@@ -56,15 +56,15 @@ Read at your own pace, revise before an interview, or share with a friend who is
 | **17** | Gradient descent | ✅ Published | [▶️ YouTube](https://youtu.be/0En_1WyTxwY) · [📝 Notes](episodes/ep17-gradient-descent/) |
 | **18** | Backpropagation | ✅ Published | [▶️ YouTube](https://youtu.be/IIdPIVMlR80) · [📝 Notes](episodes/ep18-backpropagation/) |
 | **19** | CNNs: how AI sees | ✅ Published | [▶️ YouTube](https://youtu.be/q7_phtWHOzU) · [📝 Notes](episodes/ep19-cnns-how-ai-sees/) |
-| **20** | Memory before transformers: RNNs & LSTMs | ✅ Published | [▶️ YouTube](https://youtu.be/sQQqpoP4Td8) |
+| **20** | Memory before transformers: RNNs & LSTMs | ✅ Published | [▶️ YouTube](https://youtu.be/sQQqpoP4Td8) · [📝 Notes](episodes/ep20-rnns-lstms/) |
 
 ### 🔤 Phase 4 · Language & Transformers
 
 | # | Episode | Status | Watch |
 |:--:|:--|:--:|:--:|
-| **21** | From text to tokens | ✅ Published | [▶️ YouTube](https://youtu.be/D5ASgzWPxwk) |
-| **22** | Embeddings: meaning as coordinates | ✅ Published | [▶️ YouTube](https://youtu.be/4cn6PxIGbeA) |
-| **23** | Attention | ✅ Published | [▶️ YouTube](https://youtu.be/BTkXrmVPrUw) |
+| **21** | From text to tokens | ✅ Published | [▶️ YouTube](https://youtu.be/D5ASgzWPxwk) · [📝 Notes](episodes/ep21-tokens/) |
+| **22** | Embeddings: meaning as coordinates | ✅ Published | [▶️ YouTube](https://youtu.be/4cn6PxIGbeA) · [📝 Notes](episodes/ep22-embeddings/) |
+| **23** | Attention | ✅ Published | [▶️ YouTube](https://youtu.be/BTkXrmVPrUw) · [📝 Notes](episodes/ep23-attention/) |
 | **24** | The Transformer | ✅ Published | [▶️ YouTube](https://youtu.be/UKJlGR7HbP4) |
 | **25** | Encoders vs decoders (BERT vs GPT) | ✅ Published | [▶️ YouTube](https://youtu.be/Azy-HZUPmm8) |
 | **26** | Pre-training: predicting the next token | ✅ Published | [▶️ YouTube](https://youtu.be/XtjmlRqAnvw) |

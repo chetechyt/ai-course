@@ -64,6 +64,6 @@ When you look for a friend in a crowd, what's the one small detail your eyes sca
 
 ---
 
-⬅️ [Ep 18 · Backpropagation](../ep18-backpropagation/) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ [Ep 20 · RNNs & LSTMs](https://youtu.be/sQQqpoP4Td8)
+⬅️ [Ep 18 · Backpropagation](../ep18-backpropagation/) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ [Ep 20 · RNNs & LSTMs](../ep20-rnns-lstms/)
 
 <sub>© 2026 Chetech · CC BY-NC 4.0</sub>
