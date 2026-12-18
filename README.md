@@ -52,10 +52,10 @@ Read at your own pace, revise before an interview, or share with a friend who is
 |:--:|:--|:--:|:--:|
 | **14** | The artificial neuron | ✅ Published | [▶️ YouTube](https://youtu.be/mBhBjaDuUcY) · [📝 Notes](episodes/ep14-artificial-neuron/) |
 | **15** | Neural networks, layers & activation functions | ✅ Published | [▶️ YouTube](https://youtu.be/n-pQfcREcFU) · [📝 Notes](episodes/ep15-neural-networks-layers-relu/) |
-| **16** | Loss functions | ✅ Published | [▶️ YouTube](https://youtu.be/8m1LhQI2cRM) |
-| **17** | Gradient descent | ✅ Published | [▶️ YouTube](https://youtu.be/0En_1WyTxwY) |
-| **18** | Backpropagation | ✅ Published | [▶️ YouTube](https://youtu.be/IIdPIVMlR80) |
-| **19** | CNNs: how AI sees | ✅ Published | [▶️ YouTube](https://youtu.be/q7_phtWHOzU) |
+| **16** | Loss functions | ✅ Published | [▶️ YouTube](https://youtu.be/8m1LhQI2cRM) · [📝 Notes](episodes/ep16-loss-functions/) |
+| **17** | Gradient descent | ✅ Published | [▶️ YouTube](https://youtu.be/0En_1WyTxwY) · [📝 Notes](episodes/ep17-gradient-descent/) |
+| **18** | Backpropagation | ✅ Published | [▶️ YouTube](https://youtu.be/IIdPIVMlR80) · [📝 Notes](episodes/ep18-backpropagation/) |
+| **19** | CNNs: how AI sees | ✅ Published | [▶️ YouTube](https://youtu.be/q7_phtWHOzU) · [📝 Notes](episodes/ep19-cnns-how-ai-sees/) |
 | **20** | Memory before transformers: RNNs & LSTMs | ✅ Published | [▶️ YouTube](https://youtu.be/sQQqpoP4Td8) |
 
 ### 🔤 Phase 4 · Language & Transformers

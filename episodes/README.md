@@ -20,4 +20,8 @@ Notes are being added newest episodes first. See the [course roadmap](../README.
 | **13** | Data quality, features & bias in data | [📝 open](./ep13-data-quality-bias/) |
 | **14** | The artificial neuron | [📝 open](./ep14-artificial-neuron/) |
 | **15** | Neural networks, layers & activation functions | [📝 open](./ep15-neural-networks-layers-relu/) |
+| **16** | Loss functions | [📝 open](./ep16-loss-functions/) |
+| **17** | Gradient descent | [📝 open](./ep17-gradient-descent/) |
+| **18** | Backpropagation | [📝 open](./ep18-backpropagation/) |
+| **19** | CNNs: how AI sees | [📝 open](./ep19-cnns-how-ai-sees/) |
 | **29** | From base model to assistant: post-training | [📝 open](./ep29-post-training/) |

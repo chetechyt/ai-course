@@ -74,6 +74,6 @@ When you recognise a friend's face, do you notice small details first, or the wh
 
 ---
 
-⬅️ [Ep 14 · The artificial neuron](../ep14-artificial-neuron/) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ [Ep 16 · Loss functions](https://youtu.be/8m1LhQI2cRM)
+⬅️ [Ep 14 · The artificial neuron](../ep14-artificial-neuron/) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ [Ep 16 · Loss functions](../ep16-loss-functions/)
 
 <sub>© 2026 Chetech · CC BY-NC 4.0</sub>
