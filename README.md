@@ -27,7 +27,7 @@ Read at your own pace, revise before an interview, or share with a friend who is
 
 | # | Episode | Status | Watch |
 |:--:|:--|:--:|:--:|
-| **01** | What is AI? (myths vs reality) | ✅ Published | ▶️ on the channel · [📝 Notes](episodes/ep01-what-is-ai/) |
+| **01** | What is AI? (myths vs reality) | ✅ Published | [▶️ YouTube](https://youtu.be/on12AwjAQeE) · [📝 Notes](episodes/ep01-what-is-ai/) |
 | **02** | A short history of AI | ✅ Published | [▶️ YouTube](https://youtu.be/rdr5NkdYAfw) · [📝 Notes](episodes/ep02-history-of-ai/) |
 | **03** | AI vs ML vs Deep Learning vs GenAI | ✅ Published | [▶️ YouTube](https://youtu.be/F2U0DEhzJ0s) · [📝 Notes](episodes/ep03-ai-vs-ml-vs-deep-learning-vs-genai/) |
 | **04** | How machines “learn” from data | ✅ Published | [▶️ YouTube](https://youtu.be/MPj_eMNuDDw) · [📝 Notes](episodes/ep04-how-machines-learn/) |
@@ -39,19 +39,19 @@ Read at your own pace, revise before an interview, or share with a friend who is
 | # | Episode | Status | Watch |
 |:--:|:--|:--:|:--:|
 | **07** | Regression | ✅ Published | [▶️ YouTube](https://youtu.be/X3cJ1kGKUeI) · [📝 Notes](episodes/ep07-linear-regression/) |
-| **08** | Classification | ✅ Published | [▶️ YouTube](https://youtu.be/Jo17-NhFvj4) |
-| **09** | Clustering | ✅ Published | [▶️ YouTube](https://youtu.be/9DJwfct2tcY) |
-| **10** | Decision trees, random forests & boosting | ✅ Published | [▶️ YouTube](https://youtu.be/KYG7DYjVW0c) |
-| **11** | Overfitting, underfitting & the bias–variance tradeoff | ✅ Published | [▶️ YouTube](https://youtu.be/gayNbe9-T-o) |
-| **12** | Evaluation metrics: accuracy, precision, recall, F1 | ✅ Published | [▶️ YouTube](https://youtu.be/3A3TuNNYFq4) |
-| **13** | Data quality, features & bias in data | ✅ Published | [▶️ YouTube](https://youtu.be/6SU45s8ga3Q) |
+| **08** | Classification | ✅ Published | [▶️ YouTube](https://youtu.be/Jo17-NhFvj4) · [📝 Notes](episodes/ep08-classification/) |
+| **09** | Clustering | ✅ Published | [▶️ YouTube](https://youtu.be/9DJwfct2tcY) · [📝 Notes](episodes/ep09-clustering-k-means/) |
+| **10** | Decision trees, random forests & boosting | ✅ Published | [▶️ YouTube](https://youtu.be/KYG7DYjVW0c) · [📝 Notes](episodes/ep10-decision-trees-random-forests-boosting/) |
+| **11** | Overfitting, underfitting & the bias–variance tradeoff | ✅ Published | [▶️ YouTube](https://youtu.be/gayNbe9-T-o) · [📝 Notes](episodes/ep11-overfitting-underfitting/) |
+| **12** | Evaluation metrics: accuracy, precision, recall, F1 | ✅ Published | [▶️ YouTube](https://youtu.be/3A3TuNNYFq4) · [📝 Notes](episodes/ep12-precision-recall-f1/) |
+| **13** | Data quality, features & bias in data | ✅ Published | [▶️ YouTube](https://youtu.be/6SU45s8ga3Q) · [📝 Notes](episodes/ep13-data-quality-bias/) |
 
 ### 🧠 Phase 3 · Deep Learning
 
 | # | Episode | Status | Watch |
 |:--:|:--|:--:|:--:|
-| **14** | The artificial neuron | ✅ Published | [▶️ YouTube](https://youtu.be/mBhBjaDuUcY) |
-| **15** | Neural networks, layers & activation functions | ✅ Published | [▶️ YouTube](https://youtu.be/n-pQfcREcFU) |
+| **14** | The artificial neuron | ✅ Published | [▶️ YouTube](https://youtu.be/mBhBjaDuUcY) · [📝 Notes](episodes/ep14-artificial-neuron/) |
+| **15** | Neural networks, layers & activation functions | ✅ Published | [▶️ YouTube](https://youtu.be/n-pQfcREcFU) · [📝 Notes](episodes/ep15-neural-networks-layers-relu/) |
 | **16** | Loss functions | ✅ Published | [▶️ YouTube](https://youtu.be/8m1LhQI2cRM) |
 | **17** | Gradient descent | ✅ Published | [▶️ YouTube](https://youtu.be/0En_1WyTxwY) |
 | **18** | Backpropagation | ✅ Published | [▶️ YouTube](https://youtu.be/IIdPIVMlR80) |

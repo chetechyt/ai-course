@@ -67,6 +67,6 @@ Pick one number you'd love to predict (a cricket score, your electricity bill). 
 
 ---
 
-⬅️ [Ep 06 · Features, labels & train/validation/test splits](../ep06-features-labels-data-splits/) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ [Ep 08 · Classification](https://youtu.be/Jo17-NhFvj4)
+⬅️ [Ep 06 · Features, labels & train/validation/test splits](../ep06-features-labels-data-splits/) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ [Ep 08 · Classification](../ep08-classification/)
 
 <sub>© 2026 Chetech · CC BY-NC 4.0</sub>

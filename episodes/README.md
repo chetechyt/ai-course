@@ -12,4 +12,12 @@ Notes are being added newest episodes first. See the [course roadmap](../README.
 | **05** | The ways machines learn: supervised, unsupervised, self-supervised & reinforcement | [📝 open](./ep05-ways-machines-learn/) |
 | **06** | Data: features, labels & train/validation/test splits | [📝 open](./ep06-features-labels-data-splits/) |
 | **07** | Regression | [📝 open](./ep07-linear-regression/) |
+| **08** | Classification | [📝 open](./ep08-classification/) |
+| **09** | Clustering | [📝 open](./ep09-clustering-k-means/) |
+| **10** | Decision trees, random forests & boosting | [📝 open](./ep10-decision-trees-random-forests-boosting/) |
+| **11** | Overfitting, underfitting & the bias–variance tradeoff | [📝 open](./ep11-overfitting-underfitting/) |
+| **12** | Evaluation metrics: accuracy, precision, recall, F1 | [📝 open](./ep12-precision-recall-f1/) |
+| **13** | Data quality, features & bias in data | [📝 open](./ep13-data-quality-bias/) |
+| **14** | The artificial neuron | [📝 open](./ep14-artificial-neuron/) |
+| **15** | Neural networks, layers & activation functions | [📝 open](./ep15-neural-networks-layers-relu/) |
 | **29** | From base model to assistant: post-training | [📝 open](./ep29-post-training/) |
