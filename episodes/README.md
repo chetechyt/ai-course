@@ -28,4 +28,9 @@ Notes are being added newest episodes first. See the [course roadmap](../README.
 | **21** | From text to tokens | [📝 open](./ep21-tokens/) |
 | **22** | Embeddings: meaning as coordinates | [📝 open](./ep22-embeddings/) |
 | **23** | Attention | [📝 open](./ep23-attention/) |
+| **24** | The Transformer | [📝 open](./ep24-transformer/) |
+| **25** | Encoders vs decoders (BERT vs GPT) | [📝 open](./ep25-bert-vs-gpt/) |
+| **26** | Pre-training: predicting the next token | [📝 open](./ep26-pre-training/) |
+| **27** | Scaling laws | [📝 open](./ep27-scaling-laws/) |
+| **28** | How an LLM writes: temperature & sampling | [📝 open](./ep28-decoding-temperature/) |
 | **29** | From base model to assistant: post-training | [📝 open](./ep29-post-training/) |

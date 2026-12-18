@@ -65,16 +65,16 @@ Read at your own pace, revise before an interview, or share with a friend who is
 | **21** | From text to tokens | ✅ Published | [▶️ YouTube](https://youtu.be/D5ASgzWPxwk) · [📝 Notes](episodes/ep21-tokens/) |
 | **22** | Embeddings: meaning as coordinates | ✅ Published | [▶️ YouTube](https://youtu.be/4cn6PxIGbeA) · [📝 Notes](episodes/ep22-embeddings/) |
 | **23** | Attention | ✅ Published | [▶️ YouTube](https://youtu.be/BTkXrmVPrUw) · [📝 Notes](episodes/ep23-attention/) |
-| **24** | The Transformer | ✅ Published | [▶️ YouTube](https://youtu.be/UKJlGR7HbP4) |
-| **25** | Encoders vs decoders (BERT vs GPT) | ✅ Published | [▶️ YouTube](https://youtu.be/Azy-HZUPmm8) |
-| **26** | Pre-training: predicting the next token | ✅ Published | [▶️ YouTube](https://youtu.be/XtjmlRqAnvw) |
-| **27** | Scaling laws | ✅ Published | [▶️ YouTube](https://youtu.be/wx6_ZSZ1LWU) |
+| **24** | The Transformer | ✅ Published | [▶️ YouTube](https://youtu.be/UKJlGR7HbP4) · [📝 Notes](episodes/ep24-transformer/) |
+| **25** | Encoders vs decoders (BERT vs GPT) | ✅ Published | [▶️ YouTube](https://youtu.be/Azy-HZUPmm8) · [📝 Notes](episodes/ep25-bert-vs-gpt/) |
+| **26** | Pre-training: predicting the next token | ✅ Published | [▶️ YouTube](https://youtu.be/XtjmlRqAnvw) · [📝 Notes](episodes/ep26-pre-training/) |
+| **27** | Scaling laws | ✅ Published | [▶️ YouTube](https://youtu.be/wx6_ZSZ1LWU) · [📝 Notes](episodes/ep27-scaling-laws/) |
 
 ### ✨ Phase 5 · LLMs & Generative AI
 
 | # | Episode | Status | Watch |
 |:--:|:--|:--:|:--:|
-| **28** | How an LLM writes: temperature & sampling | ✅ Published | [▶️ YouTube](https://youtu.be/ptRCaBlKmLU) |
+| **28** | How an LLM writes: temperature & sampling | ✅ Published | [▶️ YouTube](https://youtu.be/ptRCaBlKmLU) · [📝 Notes](episodes/ep28-decoding-temperature/) |
 | **29** | From base model to assistant: post-training | ✅ Published | [▶️ YouTube](https://youtu.be/DEc9_-n_y-g) · [📝 Notes](episodes/ep29-post-training/) |
 | **30** | Reasoning models & test-time compute | 🎬 Up next | — |
 | **31** | Reinforcement learning with verifiable rewards | 🔜 Coming | — |

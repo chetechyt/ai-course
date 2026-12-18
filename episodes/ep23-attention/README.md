@@ -72,6 +72,6 @@ Write a sentence where "it" could mean two different things depending on one wor
 
 ---
 
-⬅️ [Ep 22 · Embeddings](../ep22-embeddings/) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ [Ep 24 · The Transformer](https://youtu.be/UKJlGR7HbP4)
+⬅️ [Ep 22 · Embeddings](../ep22-embeddings/) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ [Ep 24 · The Transformer](../ep24-transformer/)
 
 <sub>© 2026 Chetech · CC BY-NC 4.0</sub>
