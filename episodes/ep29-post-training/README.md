@@ -151,6 +151,6 @@ Diagrams are frames from the episode. The story scenes in the video are AI-gener
 
 ---
 
-⬅️ [Ep 28 · How an LLM writes: temperature & sampling](https://youtu.be/ptRCaBlKmLU) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ Ep 30 · Reasoning models & test-time compute (coming next)
+⬅️ [Ep 28 · How an LLM writes: temperature & sampling](https://youtu.be/ptRCaBlKmLU) &nbsp;·&nbsp; 🗺️ [Course roadmap](../../README.md) &nbsp;·&nbsp; ➡️ [Ep 30 · Reasoning models](../ep30-reasoning-models/)
 
 <sub>© 2026 Chetech · CC BY-NC 4.0</sub>
