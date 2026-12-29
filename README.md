@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Chetech AI Course: Beginner to Advanced" width="100%"/></p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/episodes-65-FF7A1A?style=for-the-badge&labelColor=0B3440" alt="episodes 65"/> <img src="https://img.shields.io/badge/published-30-00C2D6?style=for-the-badge&labelColor=0B3440" alt="published 30"/> <img src="https://img.shields.io/badge/level-beginner→advanced-2BC4D6?style=for-the-badge&labelColor=0B3440" alt="level beginner→advanced"/> <img src="https://img.shields.io/badge/coding-none-FF8A3D?style=for-the-badge&labelColor=0B3440" alt="coding none"/> <img src="https://img.shields.io/badge/licence-CC BY--NC 4.0-00E5FF?style=for-the-badge&labelColor=0B3440" alt="licence CC BY--NC 4.0"/>
+<img src="https://img.shields.io/badge/episodes-65-FF7A1A?style=for-the-badge&labelColor=0B3440" alt="episodes 65"/> <img src="https://img.shields.io/badge/published-31-00C2D6?style=for-the-badge&labelColor=0B3440" alt="published 31"/> <img src="https://img.shields.io/badge/level-beginner→advanced-2BC4D6?style=for-the-badge&labelColor=0B3440" alt="level beginner→advanced"/> <img src="https://img.shields.io/badge/coding-none-FF8A3D?style=for-the-badge&labelColor=0B3440" alt="coding none"/> <img src="https://img.shields.io/badge/licence-CC BY--NC 4.0-00E5FF?style=for-the-badge&labelColor=0B3440" alt="licence CC BY--NC 4.0"/>
 </p>
 
 <p align="center"><b>Free notes and diagrams for every episode of the Chetech AI course on YouTube.</b><br/>
@@ -77,8 +77,8 @@ Read at your own pace, revise before an interview, or share with a friend who is
 | **28** | How an LLM writes: temperature & sampling | ✅ Published | [▶️ YouTube](https://youtu.be/ptRCaBlKmLU) · [📝 Notes](episodes/ep28-decoding-temperature/) |
 | **29** | From base model to assistant: post-training | ✅ Published | [▶️ YouTube](https://youtu.be/DEc9_-n_y-g) · [📝 Notes](episodes/ep29-post-training/) |
 | **30** | Reasoning models & test-time compute | ✅ Published | [▶️ YouTube](https://youtu.be/Aq_KLTmI6XE) · [📝 Notes](episodes/ep30-reasoning-models/) |
-| **31** | Reinforcement learning with verifiable rewards | 🎬 Up next | — |
-| **32** | Context windows & long context | 🔜 Coming | — |
+| **31** | Reinforcement learning with verifiable rewards & reward hacking | ✅ Published | [▶️ YouTube](https://youtu.be/LUtYeES5dEs) · [📝 Notes](episodes/ep31-reward-hacking/) |
+| **32** | Context windows & long context | 🎬 Up next | — |
 | **33** | Hallucinations | 🔜 Coming | — |
 | **34** | Prompting well | 🔜 Coming | — |
 | **35** | Diffusion models: images & video | 🔜 Coming | — |

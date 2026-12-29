@@ -35,3 +35,4 @@ Notes are being added newest episodes first. See the [course roadmap](../README.
 | **28** | How an LLM writes: temperature & sampling | [📝 open](./ep28-decoding-temperature/) |
 | **29** | From base model to assistant: post-training | [📝 open](./ep29-post-training/) |
 | **30** | Reasoning models & test-time compute | [📝 open](./ep30-reasoning-models/) |
+| **31** | Reinforcement learning with verifiable rewards & reward hacking | [📝 open](./ep31-reward-hacking/) |

@@ -175,4 +175,4 @@ Diagrams are frames from the episode. The story scenes in the video are AI-gener
 
 ---
 
-⬅️ [Ep 29 · Post-training](../ep29-post-training/) · [📂 All episodes](../) · ➡️ Ep 31 · Learning from answers a computer can check (coming soon)
+⬅️ [Ep 29 · Post-training](../ep29-post-training/) · [📂 All episodes](../) · ➡️ [Ep 31 · Reward hacking](../ep31-reward-hacking/)
